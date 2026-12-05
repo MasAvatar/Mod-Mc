@@ -1,0 +1,36 @@
+{
+  "key.categories.animepowers": "พลังวิเศษอนิเมะ",
+  "key.animepowers.open_menu": "เปิดวงล้อเลือกพลัง",
+  "key.animepowers.use_power": "ใช้พลังที่เลือกไว้",
+  "key.animepowers.next_power": "พลังถัดไป",
+
+  "gui.animepowers.wheel_title": "วงล้อพลังวิเศษ",
+  "gui.animepowers.hint": "คลิกซ้าย: เลือก | คลิกขวา: เลือกและใช้ทันที | 1-8: เลือกเร็ว",
+  "msg.animepowers.cooldown": "%s ยังคูลดาวน์อยู่: %s วิ",
+  "msg.animepowers.busy": "คุณยังรวบรวมพลังอื่นอยู่!",
+
+  "power.animepowers.the_world": "THE WORLD (หยุดเวลา)",
+  "power.animepowers.the_world.desc": "หยุดเวลารอบตัว ทุกอย่างหยุดนิ่ง คุณโจมตีได้อิสระ ทุกหมัดจะระเบิดออกพร้อมกันตอนเวลาเดินต่อ (ดาเมจ x1.5)",
+  "power.animepowers.sakuya": "Sakuya: Private Square",
+  "power.animepowers.sakuya.desc": "หยุดเวลาแบบเมดแห่งคฤหาสน์สการ์เล็ต มีดเงินปรากฏรอบศัตรู แล้วพุ่งเข้าใส่พร้อมกันเมื่อเวลาเดินต่อ",
+  "power.animepowers.atomic": "I AM ATOMIC",
+  "power.animepowers.atomic.desc": "วงเวทม่วงของ Cid และระเบิดอะตอมลูกยักษ์ ลบภูมิประเทศและทุกอย่างรอบตัว ตัวคุณเองไม่เป็นอะไร",
+  "power.animepowers.hollow_purple": "Hollow Purple",
+  "power.animepowers.hollow_purple.desc": "รวมน้ำเงินกับแดงเป็นทรงกลมม่วงแห่งการลบล้าง กวาดทุกอย่างที่ขวางทางให้หายไป",
+  "power.animepowers.serious_punch": "Serious Punch",
+  "power.animepowers.serious_punch.desc": "หมัดเดียว คลื่นกระแทกรูปกรวยฉีกอากาศ ปัดศัตรูและภูมิประเทศด้านหน้าทิ้ง",
+  "power.animepowers.kamehameha": "Kamehameha",
+  "power.animepowers.kamehameha.desc": "รวมพลังที่สองมือ แล้วปล่อยลำแสงสีฟ้าขนาดยักษ์ที่เจาะทะลุโลก",
+  "power.animepowers.shadow_army": "Shadow Army",
+  "power.animepowers.shadow_army.desc": "ARISE! เรียกทหารเงาผู้ภักดีที่ตามคุณและโจมตีศัตรู",
+  "power.animepowers.instant_transmission": "Instant Transmission",
+  "power.animepowers.instant_transmission.desc": "หายตัวแล้วไปปรากฏที่จุดที่มองอยู่ พร้อมเส้นแสงทิ้งไว้ข้างหลัง",
+
+  "entity.animepowers.atomic_blast": "ระเบิดอะตอม",
+  "entity.animepowers.hollow_purple": "Hollow Purple",
+  "entity.animepowers.kamehameha": "Kamehameha",
+  "entity.animepowers.shockwave": "คลื่นกระแทก",
+  "entity.animepowers.time_clock": "นาฬิกาเวลา",
+  "entity.animepowers.knife": "มีดเงิน",
+  "entity.animepowers.shadow_soldier": "ทหารเงา"
+}
